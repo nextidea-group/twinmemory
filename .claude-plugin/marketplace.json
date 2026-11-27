@@ -1,0 +1,14 @@
+{
+  "name": "twinmemory",
+  "owner": { "name": "NextIdea Group", "url": "https://twinmemory.com" },
+  "description": "Plugins officiels TwinMemory : une mémoire partagée, versionnée et gouvernée pour vos assistants IA.",
+  "plugins": [
+    {
+      "name": "twinmemory",
+      "source": "./plugins/twinmemory",
+      "description": "Branche Claude sur votre mémoire TwinMemory : il retrouve le contexte de vos projets, clients et personnes, et y enregistre les faits durables (toujours « à valider »).",
+      "category": "productivity",
+      "tags": ["memory", "knowledge", "mcp", "okf"]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "twinmemory",
+  "displayName": "TwinMemory",
+  "version": "0.1.0",
+  "description": "Mémoire partagée pour Claude : retrouve le contexte de vos projets, clients, personnes et compétences, et enregistre les faits durables dans TwinMemory, avec leur source, toujours soumis à votre validation.",
+  "author": { "name": "NextIdea Group", "url": "https://twinmemory.com" },
+  "homepage": "https://twinmemory.com",
+  "repository": "https://github.com/nextidea-group/twinmemory",
+  "license": "MIT",
+  "keywords": ["memory", "knowledge-base", "mcp", "context", "okf", "second-brain"],
+  "icon": "./icon.svg",
+  "privacyPolicyUrl": "https://app.twinmemory.com/privacy",
+  "termsOfServiceUrl": "https://app.twinmemory.com/terms"
+}

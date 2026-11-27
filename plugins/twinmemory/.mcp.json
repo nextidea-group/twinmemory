@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "twinmemory": {
+      "type": "http",
+      "url": "https://app.twinmemory.com/mcp"
+    }
+  }
+}

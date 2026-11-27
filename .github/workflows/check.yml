@@ -1,0 +1,18 @@
+name: check
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  secrets-and-manifests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Aucun élément sensible
+        run: bash scripts/check-secrets.sh
+      - name: Manifestes JSON valides
+        run: |
+          for f in .claude-plugin/marketplace.json plugins/*/.claude-plugin/plugin.json plugins/*/.mcp.json; do
+            python3 -m json.tool "$f" > /dev/null || { echo "JSON invalide : $f"; exit 1; }
+          done

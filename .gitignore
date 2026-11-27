@@ -1,0 +1,16 @@
+# Jamais dans ce dépôt public
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.zip
+*.mcpb
+secrets/
+credentials*
+.DS_Store
+Thumbs.db
+desktop.ini
+__MACOSX/
+node_modules/
